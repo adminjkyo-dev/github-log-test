@@ -1,0 +1,2 @@
+ESOBGit VS Code test fixture only.
+esob-vscode14-out-1796277468857850300
