@@ -1,0 +1,1 @@
+Synthetic ESOBGit Codex CLI sample codex-cli-out.
