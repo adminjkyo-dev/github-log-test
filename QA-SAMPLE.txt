@@ -1,1 +1,1 @@
-Synthetic ESOBGit VS Code QA sample for the external test branch.
+Synthetic ESOBGit 0.3.19 Eclipse EGit QA sample for the external test branch.
